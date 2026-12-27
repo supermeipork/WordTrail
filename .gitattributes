@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.mp3 binary
+*.webp binary
+*.png binary
+*.woff2 binary
+*.mp4 binary
+data/words.json linguist-generated=true
+public/sentences.html linguist-generated=true
+public/audio/*.mp3 linguist-generated=true

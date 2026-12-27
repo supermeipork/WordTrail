@@ -1,0 +1,75 @@
+@font-face {
+  font-family: Folio;
+  src: url(/fonts/reader.woff2) format('woff2');
+  font-display: swap;
+  font-weight: 200 800;
+}
+:root {
+  color-scheme: light dark;
+  font:
+    16px/1.75 system-ui,
+    sans-serif;
+  color: #192738;
+  background: #faf7ef;
+  --rule: #d6d1c5;
+  --wash: #f6e9e5;
+}
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(24px, 5vw, 72px) 16px;
+}
+main > a {
+  font-weight: 550;
+}
+h1 {
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 0.6em;
+  font:
+    570 2.1rem/1.4 Folio,
+    'Songti SC',
+    STSong,
+    serif;
+}
+a {
+  color: #9b2a35;
+  text-underline-offset: 0.23em;
+}
+dl div {
+  padding: 16px 6px;
+  display: flex;
+  gap: 8px 12px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--rule);
+}
+dl div:target {
+  background: var(--wash);
+  scroll-margin-top: 17vh;
+}
+dt {
+  font-weight: 550;
+}
+dd {
+  margin: 0;
+}
+img {
+  display: block;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #f3eee4;
+    background: #191e24;
+    --rule: #454c55;
+    --wash: #40272b;
+  }
+  a {
+    color: #eda5a3;
+  }
+  img {
+    mix-blend-mode: screen;
+    filter: invert(1) hue-rotate(180deg);
+  }
+}

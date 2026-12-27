@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars*
+.env*
+*.log
+data/.cache/
+.temp/
+.venv/
+test-results/
+playwright-report/
+*.tsbuildinfo
+__pycache__/
+.ruff_cache/
+
+# Keep the production screenshots and leave the earlier design explorations local.
+.impeccable/
+PRODUCT.md
+previews/*
+!previews/live/
+*.local
+*.pem
+*.key
+*.p12
+.DS_Store

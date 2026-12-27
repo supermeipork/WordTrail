@@ -1,0 +1,7 @@
+cmudict==1.1.3
+opencc-python-reimplemented==0.1.7
+kokoro-onnx==0.7.0
+onnxruntime==1.32.0
+lameenc==1.9.0
+numpy==2.4.6
+fonttools[woff]==4.68.0

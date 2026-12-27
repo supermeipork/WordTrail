@@ -1,0 +1,16 @@
+{
+  "name": "WordTrail 英语词汇练习",
+  "short_name": "WordTrail",
+  "description": "英语四级、六级、雅思和托福词汇练习与间隔复习",
+  "lang": "zh-CN",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf7ef",
+  "theme_color": "#faf7ef",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
