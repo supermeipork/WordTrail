@@ -22,7 +22,14 @@ WordTrail is a bilingual English vocabulary workbook for Chinese learners prepar
 <p align="center">
   <a href="previews/live/phone.png"><img src="previews/live/phone.png" width="38%" alt="A mobile practice question"></a>
   &nbsp;&nbsp;
-  <a href="previews/live/correction.png"><img src="previews/live/correction.png" width="38%" alt="A correction comparing limited and abundant with a bilingual example"></a>
+  <a href="previews/live/retry.webp"><picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="previews/live/retry.webp">
+    <img src="previews/live/correction.png" width="38%" alt="A missed question about abundant becomes a spelling exercise in the notebook">
+  </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/supermeipork/WordTrail/releases/download/v1.0.0/WordTrail-demo.mp4">Download the 31-second demo with audio</a> · <a href="https://english.zhongmengdong.tech/">Try a question ↗</a>
 </p>
 
 | Practice modes | What you do |

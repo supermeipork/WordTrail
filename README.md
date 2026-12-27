@@ -22,7 +22,14 @@ WordTrail 是为四级、六级、雅思和托福备考做的英语练习册。�
 <p align="center">
   <a href="previews/live/phone.png"><img src="previews/live/phone.png" width="38%" alt="手机端的四个中文选项"></a>
   &nbsp;&nbsp;
-  <a href="previews/live/correction.png"><img src="previews/live/correction.png" width="38%" alt="答错后对比 limited 和 abundant 的含义，并阅读双语例句"></a>
+  <a href="previews/live/retry.webp"><picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="previews/live/retry.webp">
+    <img src="previews/live/correction.png" width="38%" alt="答错 abundant 后，到错词本里换成拼写题重练">
+  </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/supermeipork/WordTrail/releases/download/v1.0.0/WordTrail-demo.mp4">下载 31 秒有声演示</a> · <a href="https://english.zhongmengdong.tech/">试答一题 ↗</a>
 </p>
 
 ## 可以怎么练

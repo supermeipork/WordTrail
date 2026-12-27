@@ -7,7 +7,13 @@
   <a href="question-en.png"><img alt="Choose the Chinese meaning of abundant" width="47%" src="question-en.png"></a>
 </p>
 
-[中文题卡](question-zh.png) · [English poster](question-en.png) · [Link preview](../../public/share.png) · [QR](wordtrail-qr.svg) · [Demo and downloads](https://github.com/supermeipork/WordTrail/releases/latest)
+[中文题卡](question-zh.png) · [English poster](question-en.png) · [Link preview](../../public/share.png) · [QR](wordtrail-qr.svg)
+
+**[下载完整分享包 · Download the share kit](https://github.com/supermeipork/WordTrail/releases/download/v1.0.0/WordTrail-share-kit.zip)** · [手机演示 · MP4](https://github.com/supermeipork/WordTrail/releases/download/v1.0.0/WordTrail-demo.mp4) · [动图 · WebP](../../previews/live/retry.webp)
+
+分享包内含两张题卡、二维码、分享配图、图标、四张界面截图、中英文文案和 31 秒竖屏演示。视频配有可选的中文和英文 SRT 字幕。
+
+The kit includes both posters, the QR code, a link preview, the logo, four screenshots, bilingual post copy and a 31-second vertical demo with optional Chinese and English SRT captions.
 
 ## 中文分享文案
 
